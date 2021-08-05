@@ -1,6 +1,6 @@
 
-## Masternode collateral is 10 000 BTA
-## MN collateral needs 15 confirmations to start MN
+###  Masternode collateral is 10 000 BTA
+###  MN collateral needs 15 confirmations to start MN
 
 # Getting started
 

@@ -46,11 +46,12 @@ _*Windows: C:\Users\\Appdata\Roaming\Bata , you can also use path %AppData%\Bata
 _*Mac: ~/Library/Application Support/Bata_
 _*Linux: ~/.Bata_
 
-`# Masternode config file
- # Format: alias IP:port masternodeprivkey collateral_output_txid collateral_output_index
- # Example: mn1 127.0.0.2:9468 7y9mBodVbq5nytRyZNg169ABTeKffDNqekCPiXKWGP2ZYDRHYbk ddaa0ebeed10aef980adbf9579718aed85b533eb5816adde661221f656382dd6 0
- Format your masternode information and save the file. You can get your IP from the next step.
- MN_ALIAS VPS_IP:9468 MN_PRIVKEY TX_ID TX_INDEX`
+Masternode config file:
+
+Format: alias IP:port masternodeprivkey collateral_output_txid collateral_output_index
+Example: mn1 127.0.0.2:9468 7y9mBodVbq5nytRyZNg169ABTeKffDNqekCPiXKWGP2ZYDRHYbk ddaa0ebeed10aef980adbf9579718aed85b533eb5816adde661221f656382dd6 0
+Format your masternode information and save the file. You can get your IP from the next step.
+MN_ALIAS VPS_IP:9468 MN_PRIVKEY TX_ID TX_INDEX
 
 10) Open up an SSH Client (Putty) then log in to your VPS as root. You need to run an Ubuntu 16.04/18.04 VPS
 
